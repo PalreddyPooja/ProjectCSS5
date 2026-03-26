@@ -1,0 +1,7 @@
+.container:hover+.text{
+    display: block;
+    background-color: red;
+}
+.text{
+    display: none;
+}
